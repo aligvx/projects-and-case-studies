@@ -1,0 +1,22 @@
+# 01 — Order Dispatch & Handoff Optimization
+
+## Context & Problem Statement
+[Describe a concrete operational bottleneck in 2–3 plain sentences. Example: Merchant prep times are unconfirmed before rider dispatch, causing idle wait times at pickup and late customer deliveries.]
+
+## Objectives & Success Metrics
+- **Target Outcome:** [1 clear sentence defining the operational improvement over a 4-week rollout.]
+- **KPI 1:** [Specific metric, baseline, and target — e.g., Reduce average pickup wait time from 9 min to under 4 min.]
+- **KPI 2:** [Specific metric, baseline, and target — e.g., Decrease late-delivery refunds by 15%.]
+
+## Scope
+- **In Scope:**
+  - [Concrete deliverable 1 — e.g., Merchant "Order Ready" status trigger in existing partner tablet]
+  - [Concrete deliverable 2 — e.g., Automated delay alert for support team when prep exceeds 12 minutes]
+- **Out of Scope:**
+  - [Exclusion 1 + brief reason — e.g., Rebuilding the courier routing algorithm (requires separate data science cycle)]
+  - [Exclusion 2 + brief reason — e.g., Consumer-facing app redesign (not required to solve dispatch timing)]
+
+## Stakeholders
+- **Operations Manager:** [Primary concern — e.g., courier utilization rate and SLA compliance]
+- **Backend / Mobile Engineer:** [Primary concern — e.g., API latency and keeping changes within current sprint capacity]
+- **Merchant Support Lead:** [Primary concern — e.g., reducing manual status-check calls]
